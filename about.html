@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="О проекте PHP-фреймворки — учебный проект по фронтенд-разработке.">
+  <title>О проекте — PHP-фреймворки</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/turretcss@5.2.2/dist/turretcss.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__logo" title="На главную">
+          <img src="images/PHP-logo.svg.png" alt="Логотип PHP-фреймворки" width="100" height="40">
+          <span class="site-header__title">PHP-фреймворки</span>
+        </a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+          <ul class="main-nav__list">
+            <li><a href="index.html" class="main-nav__link">Главная</a></li>
+            <li><a href="laravel.html" class="main-nav__link">Laravel</a></li>
+            <li><a href="yii.html" class="main-nav__link">Yii</a></li>
+            <li><a href="symfony.html" class="main-nav__link">Symfony</a></li>
+            <li><a href="codeigniter.html" class="main-nav__link">CodeIgniter</a></li>
+            <li><a href="comparison.html" class="main-nav__link">Сравнение</a></li>
+            <li><a href="resources.html" class="main-nav__link">Ресурсы</a></li>
+            <li><a href="contacts.html" class="main-nav__link">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="container layout">
+    <main class="layout__main">
+      <h1>О проекте</h1>
+      <p>
+        Этот сайт — учебный проект, созданный в рамках курса по фронтенд-разработке.
+        Его цель — закрепить на практике навыки семантической, валидной и полностью
+        адаптивной вёрстки с использованием современного CSS-фреймворка.
+      </p>
+
+      <h2>Цели проекта</h2>
+      <ul>
+        <li>Освоить семантическую разметку HTML5.</li>
+        <li>Изучить и применить CSS-фреймворк <strong>Turret CSS</strong>.</li>
+        <li>Научиться создавать адаптивные макеты под мобильные, планшеты и десктопы.</li>
+        <li>Освоить методологию БЭМ для именования классов.</li>
+        <li>Применить нативный JavaScript для интерактива (бургер-меню, модальное окно).</li>
+        <li>Научиться работать с Git и размещать проекты на GitHub Pages.</li>
+      </ul>
+
+      <h2>Использованные технологии</h2>
+      <table class="comparison-table">
+        <caption>Стек технологий проекта</caption>
+        <thead>
+          <tr>
+            <th scope="col">Технология</th>
+            <th scope="col">Назначение</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">HTML5</th>
+            <td>Семантическая разметка страниц</td>
+          </tr>
+          <tr>
+            <th scope="row">Turret CSS</th>
+            <td>Базовый CSS-фреймворк</td>
+          </tr>
+          <tr>
+            <th scope="row">CSS3</th>
+            <td>Кастомные стили, Grid, Flexbox, медиа-запросы</td>
+          </tr>
+          <tr>
+            <th scope="row">JavaScript</th>
+            <td>Бургер-меню, модальное окно (нативный JS)</td>
+          </tr>
+          <tr>
+            <th scope="row">Git / GitHub</th>
+            <td>Контроль версий и хостинг репозитория</td>
+          </tr>
+          <tr>
+            <th scope="row">GitHub Pages</th>
+            <td>Деплой готового сайта</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Структура сайта</h2>
+      <p>Проект состоит из 9 связанных страниц:</p>
+      <ol>
+        <li>Главная — обзор фреймворков.</li>
+        <li>Laravel — страница о фреймворке Laravel.</li>
+        <li>Yii — страница о фреймворке Yii.</li>
+        <li>Symfony — страница о фреймворке Symfony.</li>
+        <li>CodeIgniter — страница о фреймворке CodeIgniter.</li>
+        <li>Сравнение — таблица характеристик.</li>
+        <li>Ресурсы — полезные ссылки и видео.</li>
+        <li>Контакты — форма обратной связи.</li>
+        <li>О проекте — эта страница.</li>
+      </ol>
+
+      <h2>Об авторе</h2>
+      <p>
+        Проект выполнен студентом группы ИСиТб 835 в 2026 году в качестве учебного задания
+        по фронтенд-разработке. Все материалы носят образовательный характер.
+      </p>
+    </main>
+
+    <aside class="layout__aside">
+      <section class="widget">
+        <h3 class="widget__title">Подписка на новости</h3>
+        <form class="subscribe-form" action="#" method="post">
+          <label for="subscribe-email" class="sr-only">Email</label>
+          <input type="email" id="subscribe-email" name="email" placeholder="Ваш email" required>
+          <button type="submit" class="button button--primary">Подписаться</button>
+        </form>
+      </section>
+      <section class="widget">
+        <h3 class="widget__title">Полезные ссылки</h3>
+        <ul class="widget__list">
+          <li><a href="https://developer.mozilla.org/ru/" target="_blank" rel="noopener">MDN Web Docs</a></li>
+          <li><a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C Validator</a></li>
+          <li><a href="https://turretcss.com/" target="_blank" rel="noopener">Turret CSS</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div class="site-footer__col">
+          <h4>PHP-фреймворки</h4>
+          <p>Учебный проект по фронтенд-разработке</p>
+        </div>
+        <div class="site-footer__col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О проекте</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>Контакты</h4>
+          <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+          <p>GitHub: <a href="https://github.com/">github.com</a></p>
+        </div>
+      </div>
+      <p class="site-footer__copyright">&copy; 2026 PHP-фреймворки. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

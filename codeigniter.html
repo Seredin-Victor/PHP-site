@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CodeIgniter — лёгкий и быстрый PHP-фреймворк. История, особенности, примеры кода.">
+  <title>CodeIgniter — PHP-фреймворки</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/turretcss@5.2.2/dist/turretcss.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__logo" title="На главную">
+          <img src="images/PHP-logo.svg.png" alt="Логотип PHP-фреймворки" width="40" height="40">
+          <span class="site-header__title">PHP-фреймворки</span>
+        </a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+          <ul class="main-nav__list">
+            <li><a href="index.html" class="main-nav__link">Главная</a></li>
+            <li><a href="laravel.html" class="main-nav__link">Laravel</a></li>
+            <li><a href="yii.html" class="main-nav__link">Yii</a></li>
+            <li><a href="symfony.html" class="main-nav__link">Symfony</a></li>
+            <li><a href="codeigniter.html" class="main-nav__link main-nav__link--active">CodeIgniter</a></li>
+            <li><a href="comparison.html" class="main-nav__link">Сравнение</a></li>
+            <li><a href="resources.html" class="main-nav__link">Ресурсы</a></li>
+            <li><a href="contacts.html" class="main-nav__link">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="container layout">
+    <main class="layout__main">
+      <h1>CodeIgniter</h1>
+      <p>
+        CodeIgniter — это лёгкий, быстрый и простой в освоении PHP-фреймворк,
+        созданный EllisLab в 2006 году. Его главный принцип — минимализм:
+        никаких сложных конфигураций, только необходимый набор инструментов
+        для быстрой разработки.
+      </p>
+      <p>
+        В 2014 году развитие CodeIgniter перешло к сообществу (CodeIgniter Foundation).
+        В 2020 году вышел CodeIgniter 4 — полностью переписанный под современные
+        стандарты PHP 7.4+ с поддержкой Composer и PSR-стандартов.
+      </p>
+
+      <h2>Ключевые особенности</h2>
+      <ul>
+        <li><strong>Минимальные требования</strong> — работает почти на любом хостинге.</li>
+        <li><strong>Высокая скорость</strong> — один из самых быстрых фреймворков.</li>
+        <li><strong>Простая установка</strong> — достаточно распаковать архив.</li>
+        <li><strong>Query Builder</strong> — удобная работа с БД без ORM.</li>
+        <li><strong>MVC-архитектура</strong> — чёткое разделение логики.</li>
+        <li><strong>Хорошая документация</strong> — понятна даже новичкам.</li>
+        <li><strong>CodeIgniter 4</strong> — поддержка Composer, PSR-4, CLI.</li>
+      </ul>
+
+      <h2>Пример кода</h2>
+      <pre><code>// app/Controllers/News.php (CodeIgniter 4)
+namespace App\Controllers;
+
+use App\Models\NewsModel;
+
+class News extends BaseController
+{
+    public function index()
+    {
+        $model = new NewsModel();
+        $data['news'] = $model-&gt;findAll();
+
+        return view('news/index', $data);
+    }
+
+    public function view($slug = null)
+    {
+        $model = new NewsModel();
+        $data['news'] = $model-&gt;where('slug', $slug)-&gt;first();
+
+        if (empty($data['news'])) {
+            throw new \CodeIgniter\Exceptions\PageNotFoundException($slug);
+        }
+
+        return view('news/view', $data);
+    }
+}
+
+// app/Models/NewsModel.php
+namespace App\Models;
+
+use CodeIgniter\Model;
+
+class NewsModel extends Model
+{
+    protected $table = 'news';
+    protected $primaryKey = 'id';
+    protected $allowedFields = ['title', 'slug', 'body'];
+}</code></pre>
+
+      <h2>Когда выбирать CodeIgniter</h2>
+      <ol>
+        <li>Небольшие и средние проекты с быстрым стартом.</li>
+        <li>Ограниченные ресурсы хостинга (shared hosting).</li>
+        <li>Разработка прототипов и MVP.</li>
+        <li>Команда новичков, которым нужен простой вход.</li>
+        <li>Проекты, где не нужны тяжёлые ORM и DI-контейнеры.</li>
+      </ol>
+
+      <h2>Изображение</h2>
+      <img src="images/codeigniter-1.svg"
+           srcset="images/codeigniter-1.svg 1x, images/codeigniter-1.svg 2x"
+           alt="Логотип CodeIgniter"
+           width="300" height="150"
+           loading="lazy">
+    </main>
+
+    <aside class="layout__aside">
+      <section class="widget">
+        <h3 class="widget__title">Подписка на новости</h3>
+        <form class="subscribe-form" action="#" method="post">
+          <label for="subscribe-email" class="sr-only">Email</label>
+          <input type="email" id="subscribe-email" name="email" placeholder="Ваш email" required>
+          <button type="submit" class="button button--primary">Подписаться</button>
+        </form>
+      </section>
+      <section class="widget">
+        <h3 class="widget__title">Ссылки</h3>
+        <ul class="widget__list">
+          <li><a href="https://codeigniter.com" target="_blank" rel="noopener">Официальный сайт</a></li>
+          <li><a href="https://codeigniter.com/user_guide/" target="_blank" rel="noopener">Документация</a></li>
+          <li><a href="https://github.com/codeigniter4/CodeIgniter4" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div class="site-footer__col">
+          <h4>PHP-фреймворки</h4>
+          <p>Учебный проект по фронтенд-разработке</p>
+        </div>
+        <div class="site-footer__col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О проекте</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>Контакты</h4>
+          <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+          <p>GitHub: <a href="https://github.com/">github.com</a></p>
+        </div>
+      </div>
+      <p class="site-footer__copyright">&copy; 2026 PHP-фреймворки. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

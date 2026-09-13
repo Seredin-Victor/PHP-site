@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yii — высокопроизводительный PHP-фреймворк. История, особенности, примеры кода.">
+  <title>Yii — PHP-фреймворки</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/turretcss@5.2.2/dist/turretcss.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__logo" title="На главную">
+          <img src="images/PHP-logo.svg.png" alt="Логотип PHP-фреймворки" width="40" height="40">
+          <span class="site-header__title">PHP-фреймворки</span>
+        </a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+          <ul class="main-nav__list">
+            <li><a href="index.html" class="main-nav__link">Главная</a></li>
+            <li><a href="laravel.html" class="main-nav__link">Laravel</a></li>
+            <li><a href="yii.html" class="main-nav__link main-nav__link--active">Yii</a></li>
+            <li><a href="symfony.html" class="main-nav__link">Symfony</a></li>
+            <li><a href="codeigniter.html" class="main-nav__link">CodeIgniter</a></li>
+            <li><a href="comparison.html" class="main-nav__link">Сравнение</a></li>
+            <li><a href="resources.html" class="main-nav__link">Ресурсы</a></li>
+            <li><a href="contacts.html" class="main-nav__link">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="container layout">
+    <main class="layout__main">
+      <h1>Yii</h1>
+      <p>
+        Yii (произносится как «и-и», от англ. <em>Yes It Is</em>) — высокопроизводительный
+        компонентный PHP-фреймворк для разработки веб-приложений. Первая версия вышла
+        в 2008 году, а в 2014 году был представлен Yii 2.0, полностью переписанный
+        с использованием современных стандартов PHP.
+      </p>
+      <p>
+        Yii следует архитектурному шаблону MVC и известен своей скоростью работы,
+        ленивой загрузкой и мощным инструментом генерации кода <strong>Gii</strong>.
+      </p>
+
+      <h2>Ключевые особенности</h2>
+      <ul>
+        <li><strong>Высокая производительность</strong> — один из самых быстрых PHP-фреймворков.</li>
+        <li><strong>Gii</strong> — веб-генератор кода для моделей, контроллеров и CRUD-операций.</li>
+        <li><strong>ActiveRecord</strong> — удобная работа с базой данных.</li>
+        <li><strong>Миграции</strong> — версионирование структуры БД.</li>
+        <li><strong>Встроенная поддержка REST API</strong> и аутентификации.</li>
+        <li><strong>Кэширование</strong> — поддержка APC, Memcache, Redis, файлового кэша.</li>
+      </ul>
+
+      <h2>Пример кода</h2>
+      <pre><code>// config/web.php
+return [
+    'id' =&gt; 'basic',
+    'basePath' =&gt; dirname(__DIR__),
+    'components' =&gt; [
+        'db' =&gt; [
+            'class' =&gt; 'yii\db\Connection',
+            'dsn' =&gt; 'mysql:host=localhost;dbname=test',
+            'username' =&gt; 'root',
+            'password' =&gt; '',
+        ],
+    ],
+];
+
+// models/User.php
+class User extends \yii\db\ActiveRecord
+{
+    public static function tableName()
+    {
+        return 'user';
+    }
+}
+
+// controllers/UserController.php
+public function actionIndex()
+{
+    $users = User::find()-&gt;all();
+    return $this-&gt;render('index', ['users' =&gt; $users]);
+}</code></pre>
+
+      <h2>Когда выбирать Yii</h2>
+      <ol>
+        <li>Нужна максимальная производительность при высокой нагрузке.</li>
+        <li>Разработка REST API для мобильных приложений.</li>
+        <li>Крупные корпоративные проекты с активным использованием кэша.</li>
+        <li>Команда уже знакома с ActiveRecord и MVC.</li>
+      </ol>
+
+      <h2>Изображение</h2>
+      <img src="images/yii.svg"
+           srcset="images/yii.svg 1x, images/yii.svg 2x"
+           alt="Логотип Yii"
+           width="300" height="150"
+           loading="lazy">
+    </main>
+
+    <aside class="layout__aside">
+      <section class="widget">
+        <h3 class="widget__title">Подписка на новости</h3>
+        <form class="subscribe-form" action="#" method="post">
+          <label for="subscribe-email" class="sr-only">Email</label>
+          <input type="email" id="subscribe-email" name="email" placeholder="Ваш email" required>
+          <button type="submit" class="button button--primary">Подписаться</button>
+        </form>
+      </section>
+      <section class="widget">
+        <h3 class="widget__title">Ссылки</h3>
+        <ul class="widget__list">
+          <li><a href="https://www.yiiframework.com" target="_blank" rel="noopener">Официальный сайт</a></li>
+          <li><a href="https://www.yiiframework.com/doc/" target="_blank" rel="noopener">Документация</a></li>
+          <li><a href="https://github.com/yiisoft/yii2" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div class="site-footer__col">
+          <h4>PHP-фреймворки</h4>
+          <p>Учебный проект по фронтенд-разработке</p>
+        </div>
+        <div class="site-footer__col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О проекте</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>Контакты</h4>
+          <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+          <p>GitHub: <a href="https://github.com/">github.com</a></p>
+        </div>
+      </div>
+      <p class="site-footer__copyright">&copy; 2026 PHP-фреймворки. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

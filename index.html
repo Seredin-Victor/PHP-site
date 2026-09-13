@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Обзор популярных PHP-фреймворков: Laravel, Yii, Symfony, CodeIgniter. Сравнение, особенности, примеры кода.">
+  <title>PHP-фреймворки — Главная</title>
+
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/turretcss@5.2.2/dist/turretcss.min.css">
+  <!-- Кастомные стили -->
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__inner">
+        <a href="index.html" class="site-header__logo" title="На главную">
+          <img src="images/PHP-logo.svg.png" alt="Логотип PHP-фреймворки" width="40" height="40">
+          <span class="site-header__title">PHP-фреймворки</span>
+        </a>
+
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+          <ul class="main-nav__list">
+            <li><a href="index.html" class="main-nav__link main-nav__link--active">Главная</a></li>
+            <li><a href="laravel.html" class="main-nav__link">Laravel</a></li>
+            <li><a href="yii.html" class="main-nav__link">Yii</a></li>
+            <li><a href="symfony.html" class="main-nav__link">Symfony</a></li>
+            <li><a href="codeigniter.html" class="main-nav__link">CodeIgniter</a></li>
+            <li><a href="comparison.html" class="main-nav__link">Сравнение</a></li>
+            <li><a href="resources.html" class="main-nav__link">Ресурсы</a></li>
+            <li><a href="contacts.html" class="main-nav__link">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <h1 id="hero-title" class="hero__title">PHP-фреймворки: выбор профессионала</h1>
+      <p class="hero__subtitle">Laravel, Yii, Symfony, CodeIgniter — сравнение, особенности, примеры кода</p>
+      <a href="comparison.html" class="button button--primary">Сравнить фреймворки</a>
+    </div>
+  </section>
+
+  
+  <div class="container layout">
+    <main class="layout__main" id="main-content">
+
+      <section aria-labelledby="intro-title">
+        <h2 id="intro-title">Что такое PHP-фреймворк?</h2>
+        <p>
+          PHP-фреймворк — это программная платформа, которая предоставляет готовую структуру
+          для разработки веб-приложений на языке PHP. Фреймворки ускоряют разработку,
+          обеспечивают безопасность и следуют лучшим практикам программирования.
+        </p>
+        <p>
+          В этом проекте мы рассмотрим четыре самых популярных PHP-фреймворка:
+          <strong>Laravel</strong>, <strong>Yii</strong>, <strong>Symfony</strong> и
+          <strong>CodeIgniter</strong>. Каждый из них имеет свои сильные стороны и области применения.
+        </p>
+      </section>
+
+      <section aria-labelledby="frameworks-title">
+        <h2 id="frameworks-title">Обзор фреймворков</h2>
+
+        <article class="card">
+          <img src="images/laravel-3.svg" alt="Логотип Laravel" width="120" height="80" loading="lazy">
+          <h3>Laravel</h3>
+          <p>
+            Самый популярный PHP-фреймворк. Отличается элегантным синтаксисом,
+            мощным ORM Eloquent, шаблонизатором Blade и богатой экосистемой.
+          </p>
+          <a href="laravel.html" class="button button--outline">Подробнее</a>
+        </article>
+
+        <article class="card">
+          <img src="images/yii.svg" alt="Логотип Yii" width="120" height="80" loading="lazy">
+          <h3>Yii</h3>
+          <p>
+            Высокопроизводительный компонентный фреймворк. Отлично подходит для
+            разработки RESTful API и крупных корпоративных приложений.
+          </p>
+          <a href="yii.html" class="button button--outline">Подробнее</a>
+        </article>
+
+        <article class="card">
+          <img src="images/Symfony2.svg.png" alt="Логотип Symfony" width="120" height="80" loading="lazy">
+          <h3>Symfony</h3>
+          <p>
+            Модульный фреймворк, состоящий из переиспользуемых компонентов.
+            Используется в Drupal, а также лежит в основе Laravel.
+          </p>
+          <a href="symfony.html" class="button button--outline">Подробнее</a>
+        </article>
+
+        <article class="card">
+          <img src="images/codeigniter-1.svg" alt="Логотип CodeIgniter" width="120" height="80" loading="lazy">
+          <h3>CodeIgniter</h3>
+          <p>
+            Лёгкий и быстрый фреймворк с минимальными требованиями.
+            Идеален для небольших проектов и быстрого прототипирования.
+          </p>
+          <a href="codeigniter.html" class="button button--outline">Подробнее</a>
+        </article>
+      </section>
+
+    </main>
+
+
+    <aside class="layout__aside" aria-label="Дополнительная информация">
+      <section class="widget">
+        <h3 class="widget__title">Подписка на новости</h3>
+        <form class="subscribe-form" action="#" method="post">
+          <label for="subscribe-email" class="sr-only">Email</label>
+          <input type="email" id="subscribe-email" name="email" placeholder="Ваш email" required>
+          <button type="submit" class="button button--primary">Подписаться</button>
+        </form>
+      </section>
+
+      <section class="widget">
+        <h3 class="widget__title">Быстрые ссылки</h3>
+        <ul class="widget__list">
+          <li><a href="laravel.html">Документация Laravel</a></li>
+          <li><a href="yii.html">Документация Yii</a></li>
+          <li><a href="symfony.html">Документация Symfony</a></li>
+          <li><a href="codeigniter.html">Документация CodeIgniter</a></li>
+        </ul>
+      </section>
+
+      <section class="widget">
+        <h3 class="widget__title">Реклама</h3>
+        <p class="widget__ad">Здесь могла быть ваша реклама PHP-хостинга.</p>
+      </section>
+    </aside>
+  </div>
+
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div class="site-footer__col">
+          <h4>PHP-фреймворки</h4>
+          <p>Учебный проект по фронтенд-разработке</p>
+        </div>
+        <div class="site-footer__col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О проекте</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>Контакты</h4>
+          <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+          <p>GitHub: <a href="https://github.com/">github.com</a></p>
+        </div>
+      </div>
+      <p class="site-footer__copyright">&copy; 2026 PHP-фреймворки. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" data-modal-close aria-label="Закрыть">&times;</button>
+      <h3 id="modal-title">Спасибо за подписку!</h3>
+      <p>Вы будете получать новости о PHP-фреймворках.</p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
