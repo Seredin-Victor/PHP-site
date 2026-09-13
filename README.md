@@ -1,7 +1,7 @@
 # PHP-фреймворки
 
 **Ссылка на работающий сайт (GitHub Pages):**  
-https://Seredin-Victor.github.io/php-frameworks-site/
+https://seredin-victor.github.io/PHP-site/
 
 **Ссылка на репозиторий GitHub:**  
 https://github.com/Seredin-Victor/PHP-site
