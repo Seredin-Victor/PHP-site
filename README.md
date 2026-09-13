@@ -1,10 +1,10 @@
 # PHP-фреймворки
 
 **Ссылка на работающий сайт (GitHub Pages):**  
-https://<ваш-логин>.github.io/php-frameworks-site/
+https://Seredin-Victor.github.io/php-frameworks-site/
 
 **Ссылка на репозиторий GitHub:**  
-https://github.com/<ваш-логин>/php-frameworks-site
+https://github.com/Seredin-Victor/PHP-site
 
 ---
 
@@ -44,13 +44,3 @@ https://github.com/<ваш-логин>/php-frameworks-site
 - **JavaScript (нативный)** — бургер-меню, модальное окно.
 - **Git / GitHub** — контроль версий.
 - **GitHub Pages** — деплой.
-
----
-
-## 🚀 Запуск проекта
-
-### Локальный запуск
-
-1. Скачайте или клонируйте репозиторий:
-   ```bash
-   git clone https://github.com/<ваш-логин>/php-frameworks-site.git
