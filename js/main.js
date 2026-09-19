@@ -1,7 +1,3 @@
-/**
- * PHP-фреймворки — основной скрипт
- * Бургер-меню + модальное окно
- */
 (function () {
   'use strict';
 
@@ -27,7 +23,6 @@
       });
     }
 
-    /* ===== Модальное окно ===== */
     var modal = document.getElementById('modal');
 
     if (modal) {
@@ -42,7 +37,6 @@
         });
       });
 
-      // Закрытие
       closeButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
           modal.hidden = true;
@@ -50,7 +44,6 @@
         });
       });
 
-      // Закрытие по Escape
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' && !modal.hidden) {
           modal.hidden = true;
