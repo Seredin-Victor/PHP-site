@@ -106,14 +106,22 @@ class BlogController extends AbstractController
         <li>Разработка сложных корпоративных систем и API.</li>
       </ol>
 
-      <h2>Изображение</h2>
-      <img src="images/Symfony2.svg.png"
-          srcset="images/Symfony2.svg.png 300w, images/Symfony2.svg.png 600w"
-          sizes="(max-width: 768px) 100vw, 300px"
-          alt="Логотип Symfony2"
-          title="Логотип фреймворка Symfony2"
-          width="300" height="150"
-          loading="lazy">
+      <section aria-labelledby="symfony-logo-title">
+        <h2 id="symfony-logo-title">Логотип фреймворка</h2>
+        <figure class="framework-figure">
+          <img class="framework-figure__img"
+              src="images/Symfony2.svg.png"
+              srcset="images/Symfony2.svg.png 300w, images/Symfony2.svg.png 600w"
+              sizes="(max-width: 767px) calc(100vw - 96px), (max-width: 1199px) 36vw, 440px"
+              alt="Логотип Symfony"
+              title="Логотип фреймворка Symfony"
+              width="300" height="150"
+              loading="lazy">
+          <figcaption class="framework-figure__caption">
+            Официальный логотип Symfony — компонентного фреймворка, который лежит в основе Drupal и вдохновил Laravel.
+          </figcaption>
+        </figure>
+      </section>
     </main>
 
     <aside class="layout__aside">

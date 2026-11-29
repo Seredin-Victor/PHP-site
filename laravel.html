@@ -68,15 +68,22 @@ class UserController extends Controller
     }
 }</code></pre>
 
-      <h2>Изображение</h2>
-      <!-- Стало -->
-      <img src="images/laravel-3.svg"
-          srcset="images/laravel-3.svg 300w, images/laravel-3.svg 600w"
-          sizes="(max-width: 768px) 100vw, 300px"
-          alt="Логотип Laravel"
-          title="Логотип фреймворка Laravel"
-          width="300" height="150"
-          loading="lazy">
+      <section aria-labelledby="laravel-logo-title">
+        <h2 id="laravel-logo-title">Логотип фреймворка</h2>
+        <figure class="framework-figure">
+          <img class="framework-figure__img"
+              src="images/laravel-3.svg"
+              srcset="images/laravel-3.svg 300w, images/laravel-3.svg 600w"
+              sizes="(max-width: 767px) calc(100vw - 96px), (max-width: 1199px) 36vw, 440px"
+              alt="Логотип Laravel"
+              title="Логотип фреймворка Laravel"
+              width="300" height="150"
+              loading="lazy">
+          <figcaption class="framework-figure__caption">
+            Официальный логотип Laravel. SVG — векторный формат: масштабируется без потери качества на любом экране.
+          </figcaption>
+        </figure>
+      </section>     
     </main>
 
     <aside class="layout__aside">

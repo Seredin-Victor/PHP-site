@@ -619,3 +619,61 @@ img {
     font-size: 1.1rem;
   }
 }
+/* ===== Адаптивная фигура с логотипом ===== */
+.framework-figure {
+  margin: 0;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(108, 92, 231, 0.10), transparent 55%),
+    radial-gradient(circle at 85% 80%, rgba(108, 92, 231, 0.06), transparent 50%),
+    var(--color-light);
+}
+
+.framework-figure__img {
+  width: clamp(200px, 36vw, 440px); /* плавно растёт вместе с окном */
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 8px 24px rgba(26, 26, 46, 0.12));
+}
+
+.framework-figure__caption {
+  font-size: 0.9rem;
+  color: var(--color-gray);
+  text-align: center;
+  max-width: 46ch;
+}
+
+/* ===== Скроллбары в палитре сайта (блоки кода и таблица) ===== */
+pre,
+.table-wrapper {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary) rgba(108, 92, 231, 0.15);
+}
+
+pre::-webkit-scrollbar,
+.table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+pre::-webkit-scrollbar-track,
+.table-wrapper::-webkit-scrollbar-track {
+  background: rgba(108, 92, 231, 0.12);
+  border-radius: 4px;
+}
+
+pre::-webkit-scrollbar-thumb,
+.table-wrapper::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}
+
+pre::-webkit-scrollbar-thumb:hover,
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-dark);
+}

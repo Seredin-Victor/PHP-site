@@ -99,14 +99,22 @@ public function actionIndex()
         <li>Команда уже знакома с ActiveRecord и MVC.</li>
       </ol>
 
-      <h2>Изображение</h2>
-      <img src="images/yii.svg"
-          srcset="images/yii.svg 300w, images/yii.svg 600w"
-          sizes="(max-width: 768px) 100vw, 300px"
-          alt="Логотип Yii"
-          title="Логотип фреймворка Yii"
-          width="300" height="150"
-          loading="lazy">
+      <section aria-labelledby="yii-logo-title">
+        <h2 id="yii-logo-title">Логотип фреймворка</h2>
+        <figure class="framework-figure">
+          <img class="framework-figure__img"
+              src="images/yii.svg"
+              srcset="images/yii.svg 300w, images/yii.svg 600w"
+              sizes="(max-width: 767px) calc(100vw - 96px), (max-width: 1199px) 36vw, 440px"
+              alt="Логотип Yii"
+              title="Логотип фреймворка Yii"
+              width="300" height="150"
+              loading="lazy">
+          <figcaption class="framework-figure__caption">
+            Официальный логотип Yii. Название фреймворка расшифровывается как «Yes It Is!» — векторный логотип чёткий на любых Retina-экранах.
+          </figcaption>
+        </figure>
+</section>
     </main>
 
     <aside class="layout__aside">
