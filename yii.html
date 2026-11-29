@@ -101,10 +101,12 @@ public function actionIndex()
 
       <h2>Изображение</h2>
       <img src="images/yii.svg"
-           srcset="images/yii.svg 1x, images/yii.svg 2x"
-           alt="Логотип Yii"
-           width="300" height="150"
-           loading="lazy">
+          srcset="images/yii.svg 300w, images/yii.svg 600w"
+          sizes="(max-width: 768px) 100vw, 300px"
+          alt="Логотип Yii"
+          title="Логотип фреймворка Yii"
+          width="300" height="150"
+          loading="lazy">
     </main>
 
     <aside class="layout__aside">

@@ -108,10 +108,12 @@ class BlogController extends AbstractController
 
       <h2>Изображение</h2>
       <img src="images/Symfony2.svg.png"
-           srcset="images/Symfony2.svg.png 1x, images/Symfony2.svg.png 2x"
-           alt="Логотип Symfony"
-           width="300" height="150"
-           loading="lazy">
+          srcset="images/Symfony2.svg.png 300w, images/Symfony2.svg.png 600w"
+          sizes="(max-width: 768px) 100vw, 300px"
+          alt="Логотип Symfony2"
+          title="Логотип фреймворка Symfony2"
+          width="300" height="150"
+          loading="lazy">
     </main>
 
     <aside class="layout__aside">

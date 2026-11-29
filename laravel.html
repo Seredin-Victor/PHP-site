@@ -69,11 +69,14 @@ class UserController extends Controller
 }</code></pre>
 
       <h2>Изображение</h2>
+      <!-- Стало -->
       <img src="images/laravel-3.svg"
-           srcset="images/laravel-3.svg 1x, images/laravel-3.svg 2x"
-           alt="Логотип Laravel"
-           width="300" height="150"
-           loading="lazy">
+          srcset="images/laravel-3.svg 300w, images/laravel-3.svg 600w"
+          sizes="(max-width: 768px) 100vw, 300px"
+          alt="Логотип Laravel"
+          title="Логотип фреймворка Laravel"
+          width="300" height="150"
+          loading="lazy">
     </main>
 
     <aside class="layout__aside">
