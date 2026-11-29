@@ -517,7 +517,8 @@ img {
   font-size: 0.9rem;
 }
 
-@media (max-width: 767px) {
+/* ===== Мобильные И планшеты (< 992px): бургер-меню ===== */
+@media (max-width: 991px) {
   .burger {
     display: flex;
   }
@@ -550,7 +551,10 @@ img {
     display: block;
     text-align: left;
   }
+}
 
+/* ===== Только мобильные (< 768px) ===== */
+@media (max-width: 767px) {
   .hero {
     padding: 50px 0;
   }
@@ -574,7 +578,7 @@ img {
   }
 }
 
-
+/* ===== Планшеты (≥ 768px) ===== */
 @media (min-width: 768px) {
   .layout {
     grid-template-columns: minmax(0, 1fr) 280px;
@@ -585,6 +589,7 @@ img {
   }
 }
 
+/* ===== Десктоп (≥ 992px) ===== */
 @media (min-width: 992px) {
   .layout {
     grid-template-columns: minmax(0, 1fr) 320px;
@@ -600,5 +605,17 @@ img {
 
   .hero__title {
     font-size: 3rem;
+  }
+}
+
+/* ===== Узкие десктопы (992–1199px): компактное меню с запасом ===== */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .main-nav__link {
+    padding: 8px 10px;
+    font-size: 0.95rem;
+  }
+
+  .site-header__title {
+    font-size: 1.1rem;
   }
 }
