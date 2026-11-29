@@ -26,6 +26,22 @@ https://github.com/Seredin-Victor/PHP-site
 
 - **Перейди по ссылке:** https://seredin-victor.github.io/PHP-site/
 
+## Как запустить локально
+
+1. Клонируйте репозиторий:
+   ```bash
+   git clone https://github.com/Seredin-Victor/PHP-site.git
+2. Перейдите в папку проекта:
+   ```bash 
+   cd PHP-site
+3. Откройте файл index.html в любом современном браузере.
+   ```bash 
+   # Для Python 3
+   python -m http.server
+   # Для Node.js 
+   npx serve
+4. Перейдите по адресу http://localhost:8000 (или другой порт, который укажет сервер).
+
 ### Страницы
 
 1. **Главная** (`index.html`) — обзор, hero-секция, краткое описание фреймворков.
